@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI 写作助手</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>AI 网文写作助手 (MVP)</h1>
+        <p>在下面的文本框里输入你的故事开头，然后点击“生成续写”按钮。</p>
+
+        <textarea id="story-input" rows="10" placeholder="从前有座山，山里有座庙..."></textarea>
+
+        <button id="generate-btn">生成续写</button>
+
+        <div class="result-container">
+            <h2>生成结果:</h2>
+            <div id="result-text" class="result-text">
+                <!-- AI生成的内容将显示在这里 -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
